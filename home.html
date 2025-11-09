@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Luxury - Premium Supercar Rentals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo" onclick="showPage('home')">Go <span>Luxury</span></a>
+        
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('cars')">Cars</a></li>
+            <li><a href="#" onclick="showPage('about')">About</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+
+        <div class="auth-buttons">
+            <a href="#" class="btn btn-outline" onclick="showPage('signin')">Sign In</a>
+            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Experience Premium Supercar Luxury</h1>
+                <p>Rent the world's most exclusive supercars for the ultimate driving experience</p>
+                <a href="#" class="btn btn-primary" onclick="showPage('cars')">Browse Fleet</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Supercars</h2>
+                    <p>Choose from our exclusive collection of high-performance vehicles</p>
+                </div>
+
+                <div class="cars-grid">
+                    <div class="car-card">
+                        <img src="https://www.motortrend.com/uploads/sites/11/2020/11/Lamborghini-Aventador-SVJ-4.jpg?interpolation=lanczos-none&fit=around|660:371?w=512&width=512&q=75&format=webp" alt="Lamborghini Aventador in sleek black with signature scissor doors" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Lamborghini Aventador</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 217 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs5,00,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://th.bing.com/th/id/OIP.3zv0mOCPCrp-OYCPLVmX4wHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ferrari 488 Spider in classic red with retractable hardtop" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Ferrari 488 Spider</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 203 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs2,00,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://th.bing.com/th/id/OIP.4HhTvWudjj8rR0l12JYS0AHaEf?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="McLaren 720S in sleek silver with dihedral doors" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">McLaren 720S</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 212 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs1,90,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--light-blue);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Go Luxury?</h2>
+                    <p>Experience the difference of premium car rental service</p>
+                </div>
+
+                <div class="cars-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-star feature-icon"></i>
+                        <h3>Premium Fleet</h3>
+                        <p>Only the finest supercars from top manufacturers</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt feature-icon"></i>
+                        <h3>Full Insurance</h3>
+                        <p>Comprehensive coverage for complete peace of mind</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-headset feature-icon"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Our team is always available to assist you</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Cars Page -->
+    <div id="cars" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Our Supercar Collection</h1>
+                <p>Browse our exclusive fleet of high-performance vehicles</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Available Supercars</h2>
+                    <p>Select from our curated collection of luxury vehicles</p>
+                </div>
+
+                <div class="cars-grid">
+                    <div class="car-card">
+                        <img src="https://autonexa.com/storage/uploads/2025/09/Porsche%20911%20Turbo%20S%20new_1757665792.webp" alt="Porsche 911 Turbo S in sleek silver with iconic design" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Porsche 911 Turbo S</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 205 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">RS60,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://cdn.motor1.com/images/mgl/xqZoAk/s1/2023-audi-r8-v10-gt-rwd.jpg" alt="Audi R8 V10 in glossy black with aggressive styling" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Audi R8 V10</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 205 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs6,00,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.rB-VRwdwtFD5rJ1KFKkwhQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bentley Continental GT in sophisticated blue with luxury interior" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Bentley Continental GT</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 207 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs5,00,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.dHGSORz1ZFwjpxi3I0nYYwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rolls Royce Wraith in majestic black with iconic Spirit of Ecstasy" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Rolls Royce Wraith</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 155 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">$1,799 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://cdn.motor1.com/images/mgl/XBGv4l/s1/mercedes-amg-gt-gt2-pro.jpg" alt="Mercedes AMG GT in brilliant white with sporty design" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Mercedes AMG GT</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 195 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs60,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.NsKyOajmCLljbVONB0KgaAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Aston Martin DBS in racing green with British elegance" class="car-image">
+                        <div class="car-content">
+                            <h3 class="car-title">Aston Martin DBS</h3>
+                            <div class="car-details">
+                                <span class="car-detail"><i class="fas fa-tachometer-alt"></i> 211 mph</span>
+                                <span class="car-detail"><i class="fas fa-gas-pump"></i> Premium</span>
+                            </div>
+                            <div class="car-price">Rs1,00,000 <span>/ day</span></div>
+                            <a href="#" class="btn btn-primary" onclick="showPage('signup')">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>About Go Luxury</h1>
+                <p>Learn about our mission to provide exceptional supercar rental experiences</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div>
+                        <h2>Our Story</h2>
+                        <p>Founded in 2015, Go Luxury began with a simple mission: to make exclusive supercar experiences accessible to enthusiasts and special occasion celebrations. What started as a small fleet of high-performance vehicles has grown into the premier luxury car rental service.</p>
+                        <p>Our team of automotive experts carefully curates each vehicle in our fleet, ensuring that every car meets our strict standards for performance, maintenance, and presentation.</p>
+                    </div>
+                    <div>
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/890395f0-918b-443c-b193-bb669a48d728.png" alt="Luxury car showroom with multiple premium vehicles on display" style="width: 100%; border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--light-blue);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Values</h2>
+                </div>
+                <div class="cars-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-gem feature-icon"></i>
+                        <h3>Excellence</h3>
+                        <p>We strive for excellence in every aspect of our service, from vehicle maintenance to customer experience.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-lock feature-icon"></i>
+                        <h3>Trust</h3>
+                        <p>We build relationships based on trust, transparency, and reliability with our clients.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-heart feature-icon"></i>
+                        <h3>Passion</h3>
+                        <p>Our team shares a genuine passion for extraordinary automobiles and unforgettable experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>Get in touch with our team for any inquiries</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-content">
+                    <div>
+                        <h2>Get In Touch</h2>
+                        <p>Our dedicated team is available to answer any questions you may have about our fleet, rental process, or special requests.</p>
+                        
+                        <div style="margin-top: 2rem;">
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> 123 Luxury Lane, Beverly Hills, CA 90210</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> (888) 555-LUXURY</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> info@goluxury.com</p>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+                            <p>Saturday: 10:00 AM - 5:00 PM</p>
+                            <p>Sunday: By appointment only</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="form-container">
+                            <h3>Send us a Message</h3>
+                            <form>
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" rows="5" style="width: 100%; padding: 1rem; border: 2px solid var(--gray-light); border-radius: 8px;" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sign In Page -->
+    <div id="signin" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Sign In</h1>
+                <p>Access your Go Luxury account</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+                        <div class="form-switch">
+                            <p>Don't have an account? <a href="#" onclick="showPage('signup')">Sign up here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sign Up Page -->
+    <div id="signup" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Create Account</h1>
+                <p>Join Go Luxury to start renting premium supercars</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email Address</label>
+                            <input type="email" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-phone">Phone Number</label>
+                            <input type="tel" id="signup-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm">Confirm Password</label>
+                            <input type="password" id="signup-confirm" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+                        <div class="form-switch">
+                            <p>Already have an account? <a href="#" onclick="showPage('signin')">Sign in here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Go Luxury</h3>
+                    <p>Premium supercar rental experiences for unforgettable moments and exceptional journeys.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#" onclick="showPage('home')">Home</a>
+                    <a href="#" onclick="showPage('cars')">Our Fleet</a>
+                    <a href="#" onclick="showPage('about')">About Us</a>
+                    <a href="#" onclick="showPage('contact')">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>123 Luxury Lane, Beverly Hills, CA 90210</p>
+                    <p>Phone: (888) 555-LUXURY</p>
+                    <p>Email: info@goluxury.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2023 Go Luxury. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page navigation
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            
+            // Scroll to top when changing pages
+            window.scrollTo(0, 0);
+        }
+        
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const isClickInsideNav = event.target.closest('.navbar');
+            if (!isClickInsideNav) {
+                document.querySelector('.nav-links').classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
